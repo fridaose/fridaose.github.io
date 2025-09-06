@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculatrice</title>
+</head>
+<body>
+    <h2>Calculatrice</h2>
+    <input type="number" id="num1">
+    <input type="number" id="num2">
+    <button onclick="add()">Addition</button>
+    <p id="result"></p>
+
+    <script>
+        function add(){
+            let n1 = parseFloat(document.getElementById("num1").value);
+            let n2 = parseFloat(document.getElementById("num2").value);
+            document.getElementById("result").innerText = "Résultat: " + (n1+n2);
+        }
+    </script>
+</body>
+</html>
