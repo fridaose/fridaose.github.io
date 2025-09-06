@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Jeu de Devinette</title>
+</head>
+<body>
+    <h2>Jeu de Devinette</h2>
+    <p>Devinez un nombre entre 1 et 10 :</p>
+    <input type="number" id="guess">
+    <button onclick="checkGuess()">Vérifier</button>
+    <p id="result"></p>
+
+    <script>
+        const secret = Math.floor(Math.random() * 10) + 1;
+        function checkGuess(){
+            let guess = document.getElementById("guess").value;
+            let result = document.getElementById("result");
+            if(guess == secret){
+                result.innerHTML = "Bravo ! Vous avez trouvé 🎉";
+            } else {
+                result.innerHTML = "Raté, essayez encore.";
+            }
+        }
+    </script>
+</body>
+</html>
